@@ -1,0 +1,59 @@
+spring:
+  application:
+    name: backend
+
+  datasource:
+    url: jdbc:postgresql://localhost:5263/eduevent
+    username: eduevent
+    password: eduevent
+
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+    # 'none', 'validate', 'update', 'create-drop'
+    hibernate:
+      ddl-auto: validate
+
+    show-sql: false
+
+    properties:
+      hibernate:
+        format_sql: true
+
+  mail:
+    host: smtp.example.com
+    port: 587
+    username: ${MAIL_USERNAME}
+    password: ${MAIL_PASSWORD}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+pl:
+  lodz:
+    p:
+      io:
+        backend:
+          features:
+            dev-mode:
+              enabled: true
+          cors:
+            allowed-origins:
+              - "http://localhost:8040"
+
+          ticket:
+            jwt:
+              issuer: eduevent
+              # Ed25519 key pair (PKCS#8 private key, X.509 public key)
+              private-key: classpath:ticket-jwt-private.pem
+              public-key: classpath:ticket-jwt-public.pem
+
+          notification:
+            firebase:
+              use-real-service: false
+              credentials-path: classpath:firebase-credentials.json
+            mail:
+              sender-address: no-reply@example.com

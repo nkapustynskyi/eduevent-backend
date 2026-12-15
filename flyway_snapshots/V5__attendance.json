@@ -1,0 +1,3021 @@
+{
+  "snapshot": {
+    "created": "2026-12-03T22:25:18.392",
+    "database": {
+      "productVersion": "2026.2.3",
+      "shortName": "intellijPsiClass",
+      "majorVersion": "0",
+      "minorVersion": "0",
+      "user": "Jan",
+      "productName": "IDEA Data Grid Snapshot",
+      "url": "jpab?generationContext=3eb38ec1-5ba4-4b4c-93d8-f4c10a5f171b"
+    },
+    "metadata": {
+      "generationContext": {
+        "dbmsType": "postgresql"
+      }
+    },
+    "objects": {
+      "liquibase.structure.core.Catalog": [
+        {
+          "catalog": {
+            "default": true,
+            "name": "JPA_BUDDY",
+            "snapshotId": "4ade306"
+          }
+        }
+      ]
+      ,
+      "liquibase.structure.core.Column": [
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "activity_name",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade476",
+            "snapshotId": "4ade484",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "allowed_entries",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade399",
+            "snapshotId": "4ade403",
+            "type": {
+              "typeName": "INT"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "check_state",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade360",
+            "snapshotId": "4ade366",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "content",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade420",
+            "snapshotId": "4ade425",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "created_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade346",
+            "snapshotId": "4ade348",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "created_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade371",
+            "snapshotId": "4ade373",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "created_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade318",
+            "snapshotId": "4ade320",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "created_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade308",
+            "snapshotId": "4ade314",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "created_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade381",
+            "snapshotId": "4ade383",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "created_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade420",
+            "snapshotId": "4ade422",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "created_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade487",
+            "snapshotId": "4ade490",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "created_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade444",
+            "snapshotId": "4ade447",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "created_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade498",
+            "snapshotId": "4ade501",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "created_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade476",
+            "snapshotId": "4ade479",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "created_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade328",
+            "snapshotId": "4ade330",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "created_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade399",
+            "snapshotId": "4ade401",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "created_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade360",
+            "snapshotId": "4ade363",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "created_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade428",
+            "snapshotId": "4ade431",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "created_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade465",
+            "snapshotId": "4ade470",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "created_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade409",
+            "snapshotId": "4ade412",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "created_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade335",
+            "snapshotId": "4ade342",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "description",
+            "nullable": true,
+            "relation": "liquibase.structure.core.Table#4ade318",
+            "snapshotId": "4ade323",
+            "type": {
+              "typeName": "TEXT"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "description",
+            "nullable": true,
+            "relation": "liquibase.structure.core.Table#4ade381",
+            "snapshotId": "4ade387",
+            "type": {
+              "typeName": "TEXT"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "email",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade346",
+            "snapshotId": "4ade353",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "employee_id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade371",
+            "snapshotId": "4ade376",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "end_date",
+            "nullable": true,
+            "relation": "liquibase.structure.core.Table#4ade371",
+            "snapshotId": "4ade378",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "end_date",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade381",
+            "snapshotId": "4ade390",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "end_datetime",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade476",
+            "snapshotId": "4ade483",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "entityname",
+            "nullable": true,
+            "relation": "liquibase.structure.core.Table#4ade461",
+            "snapshotId": "4ade463",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "event_id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade308",
+            "snapshotId": "4ade310",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "event_id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade381",
+            "snapshotId": "4ade385",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "event_id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade335",
+            "snapshotId": "4ade338",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "event_status",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade318",
+            "snapshotId": "4ade324",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "event_term_attendance_check_session_entity_id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade455",
+            "snapshotId": "4ade458",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "event_term_attendance_check_session_id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade360",
+            "snapshotId": "4ade365",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "event_term_id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade371",
+            "snapshotId": "4ade375",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "event_term_id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade498",
+            "snapshotId": "4ade503",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "event_term_id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade476",
+            "snapshotId": "4ade481",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "event_term_id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade428",
+            "snapshotId": "4ade433",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "expiry_date",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade487",
+            "snapshotId": "4ade494",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "expiry_date",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade444",
+            "snapshotId": "4ade451",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "first_name",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade346",
+            "snapshotId": "4ade350",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade346",
+            "snapshotId": "4ade345",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade371",
+            "snapshotId": "4ade370",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade318",
+            "snapshotId": "4ade317",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade308",
+            "snapshotId": "4ade313",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade381",
+            "snapshotId": "4ade380",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade420",
+            "snapshotId": "4ade419",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade487",
+            "snapshotId": "4ade489",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade444",
+            "snapshotId": "4ade446",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade498",
+            "snapshotId": "4ade500",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade476",
+            "snapshotId": "4ade478",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade328",
+            "snapshotId": "4ade327",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade399",
+            "snapshotId": "4ade398",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade360",
+            "snapshotId": "4ade362",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade428",
+            "snapshotId": "4ade430",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade465",
+            "snapshotId": "4ade469",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade409",
+            "snapshotId": "4ade411",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade335",
+            "snapshotId": "4ade341",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "identification_number",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade399",
+            "snapshotId": "4ade404",
+            "type": {
+              "typeName": "INT"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "is_available",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade428",
+            "snapshotId": "4ade436",
+            "type": {
+              "typeName": "BOOLEAN"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "is_enabled",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade346",
+            "snapshotId": "4ade356",
+            "type": {
+              "typeName": "BOOLEAN"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "is_revoked",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade444",
+            "snapshotId": "4ade452",
+            "type": {
+              "typeName": "BOOLEAN"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "last_name",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade346",
+            "snapshotId": "4ade351",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "last_used_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade465",
+            "snapshotId": "4ade473",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "location",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade381",
+            "snapshotId": "4ade388",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "name",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade318",
+            "snapshotId": "4ade322",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "name",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade381",
+            "snapshotId": "4ade386",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "name",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade328",
+            "snapshotId": "4ade332",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "name",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade428",
+            "snapshotId": "4ade434",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "notification_id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade409",
+            "snapshotId": "4ade415",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "paid_at",
+            "nullable": true,
+            "relation": "liquibase.structure.core.Table#4ade498",
+            "snapshotId": "4ade507",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "password_hash",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade346",
+            "snapshotId": "4ade354",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "photo_url",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade346",
+            "snapshotId": "4ade352",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "price",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade399",
+            "snapshotId": "4ade406",
+            "type": {
+              "typeName": "FLOAT"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "price",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade428",
+            "snapshotId": "4ade435",
+            "type": {
+              "typeName": "FLOAT"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "registration_end_date",
+            "nullable": true,
+            "relation": "liquibase.structure.core.Table#4ade381",
+            "snapshotId": "4ade392",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "registration_status",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade498",
+            "snapshotId": "4ade504",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "reserved_at",
+            "nullable": true,
+            "relation": "liquibase.structure.core.Table#4ade498",
+            "snapshotId": "4ade506",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "rev",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade461",
+            "snapshotId": "4ade462",
+            "type": {
+              "typeName": "BIGINT"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "rev",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade439",
+            "snapshotId": "4ade441",
+            "type": {
+              "typeName": "BIGINT"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "revtstmp",
+            "nullable": true,
+            "relation": "liquibase.structure.core.Table#4ade439",
+            "snapshotId": "4ade442",
+            "type": {
+              "typeName": "BIGINT"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "role",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade346",
+            "snapshotId": "4ade355",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "role",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade335",
+            "snapshotId": "4ade339",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "seat_limit",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade381",
+            "snapshotId": "4ade391",
+            "type": {
+              "typeName": "INT"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "start_date",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade371",
+            "snapshotId": "4ade377",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "start_date",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade381",
+            "snapshotId": "4ade389",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "start_datetime",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade476",
+            "snapshotId": "4ade482",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "status",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade409",
+            "snapshotId": "4ade416",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "tag_id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade308",
+            "snapshotId": "4ade311",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "ticket_checks_id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade455",
+            "snapshotId": "4ade457",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "ticket_id",
+            "nullable": true,
+            "relation": "liquibase.structure.core.Table#4ade498",
+            "snapshotId": "4ade505",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "ticket_id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade360",
+            "snapshotId": "4ade368",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "title",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade420",
+            "snapshotId": "4ade424",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "token",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade487",
+            "snapshotId": "4ade492",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "token",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade444",
+            "snapshotId": "4ade449",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "token",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade465",
+            "snapshotId": "4ade467",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "type_name",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade399",
+            "snapshotId": "4ade405",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "updated_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade346",
+            "snapshotId": "4ade349",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "updated_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade371",
+            "snapshotId": "4ade374",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "updated_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade318",
+            "snapshotId": "4ade321",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "updated_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade308",
+            "snapshotId": "4ade315",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "updated_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade381",
+            "snapshotId": "4ade384",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "updated_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade420",
+            "snapshotId": "4ade423",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "updated_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade487",
+            "snapshotId": "4ade491",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "updated_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade444",
+            "snapshotId": "4ade448",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "updated_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade498",
+            "snapshotId": "4ade502",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "updated_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade476",
+            "snapshotId": "4ade480",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "updated_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade328",
+            "snapshotId": "4ade331",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "updated_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade399",
+            "snapshotId": "4ade402",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "updated_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade360",
+            "snapshotId": "4ade364",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "updated_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade428",
+            "snapshotId": "4ade432",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "updated_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade465",
+            "snapshotId": "4ade471",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "updated_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade409",
+            "snapshotId": "4ade413",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "updated_at",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade335",
+            "snapshotId": "4ade343",
+            "type": {
+              "columnSize": "6!{java.lang.Integer}",
+              "typeName": "DATETIME"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "used",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade487",
+            "snapshotId": "4ade495",
+            "type": {
+              "typeName": "BOOLEAN"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "user_id",
+            "nullable": true,
+            "relation": "liquibase.structure.core.Table#4ade487",
+            "snapshotId": "4ade493",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "user_id",
+            "nullable": true,
+            "relation": "liquibase.structure.core.Table#4ade444",
+            "snapshotId": "4ade450",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "user_id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade465",
+            "snapshotId": "4ade472",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "user_id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade409",
+            "snapshotId": "4ade414",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "user_id",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade335",
+            "snapshotId": "4ade337",
+            "type": {
+              "typeName": "UUID"
+            }
+          }
+        },
+        {
+          "column": {
+            "certainDataType": false,
+            "name": "verification_method",
+            "nullable": false,
+            "relation": "liquibase.structure.core.Table#4ade360",
+            "snapshotId": "4ade367",
+            "type": {
+              "columnSize": "255!{java.lang.Integer}",
+              "typeName": "VARCHAR"
+            }
+          }
+        }
+      ]
+      ,
+      "liquibase.structure.core.ForeignKey": [
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade376"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade371",
+            "name": "FK_ATTENDANCE_CHECK_SESSION_ON_EMPLOYEE",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade345"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade346",
+            "snapshotId": "4ade395"
+          }
+        },
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade375"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade371",
+            "name": "FK_ATTENDANCE_CHECK_SESSION_ON_EVENTTERM",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade380"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade381",
+            "snapshotId": "4ade379"
+          }
+        },
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade310"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade308",
+            "name": "FK_EVENT_TAG_ENTITY_ON_EVENT",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade317"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade318",
+            "snapshotId": "4ade316"
+          }
+        },
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade311"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade308",
+            "name": "FK_EVENT_TAG_ENTITY_ON_TAG",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade327"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade328",
+            "snapshotId": "4ade326"
+          }
+        },
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade385"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade381",
+            "name": "FK_EVENT_TERM_ON_EVENT",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade317"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade318",
+            "snapshotId": "4ade393"
+          }
+        },
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade493"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade487",
+            "name": "FK_PASSWORD_RESET_TOKEN_ON_USER",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade345"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade346",
+            "snapshotId": "4ade496"
+          }
+        },
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade450"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade444",
+            "name": "FK_REFRESH_TOKEN_ON_USER",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade345"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade346",
+            "snapshotId": "4ade453"
+          }
+        },
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade503"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade498",
+            "name": "FK_REGISTRATION_ON_EVENTTERM",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade380"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade381",
+            "snapshotId": "4ade508"
+          }
+        },
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade505"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade498",
+            "name": "FK_REGISTRATION_ON_TICKET",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade398"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade399",
+            "snapshotId": "4ade509"
+          }
+        },
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade481"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade476",
+            "name": "FK_SCHEDULE_ENTRY_ON_EVENTTERM",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade380"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade381",
+            "snapshotId": "4ade485"
+          }
+        },
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade365"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade360",
+            "name": "FK_TICKET_CHECK_ON_EVENTTERMATTENDANCECHECKSESSION",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade370"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade371",
+            "snapshotId": "4ade369"
+          }
+        },
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade368"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade360",
+            "name": "FK_TICKET_CHECK_ON_TICKET",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade398"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade399",
+            "snapshotId": "4ade397"
+          }
+        },
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade433"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade428",
+            "name": "FK_TICKET_TYPE_ON_EVENTTERM",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade380"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade381",
+            "snapshotId": "4ade437"
+          }
+        },
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade472"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade465",
+            "name": "FK_USER_DEVICE_ON_USER",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade345"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade346",
+            "snapshotId": "4ade474"
+          }
+        },
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade415"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade409",
+            "name": "FK_USER_NOTIFICATION_ON_NOTIFICATION",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade419"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade420",
+            "snapshotId": "4ade418"
+          }
+        },
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade414"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade409",
+            "name": "FK_USER_NOTIFICATION_ON_USER",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade345"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade346",
+            "snapshotId": "4ade417"
+          }
+        },
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade338"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade335",
+            "name": "FK_USER_ROLE_IN_EVENT_ON_EVENT",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade317"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade318",
+            "snapshotId": "4ade358"
+          }
+        },
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade337"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade335",
+            "name": "FK_USER_ROLE_IN_EVENT_ON_USER",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade345"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade346",
+            "snapshotId": "4ade344"
+          }
+        },
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade458"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade455",
+            "name": "fk_attchesesticche_on_eventtermattendancechecksessionentity",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade370"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade371",
+            "snapshotId": "4ade459"
+          }
+        },
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade457"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade455",
+            "name": "fk_attchesesticche_on_ticket_check_entity",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade362"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade360",
+            "snapshotId": "4ade460"
+          }
+        },
+        {
+          "foreignKey": {
+            "foreignKeyColumns": [
+              "liquibase.structure.core.Column#4ade462"
+            ]
+            ,
+            "foreignKeyTable": "liquibase.structure.core.Table#4ade461",
+            "name": "fk_revchanges_on_default_tracking_modified_entities_changelog",
+            "primaryKeyColumns": [
+              "liquibase.structure.core.Column#4ade441"
+            ]
+            ,
+            "primaryKeyTable": "liquibase.structure.core.Table#4ade439",
+            "snapshotId": "4ade464"
+          }
+        }
+      ]
+      ,
+      "liquibase.structure.core.Index": [
+        {
+          "index": {
+            "columns": [
+              {
+                "column": {
+                  "name": "id"
+                }
+              }
+            ]
+            ,
+            "name": "IX_pk_application_user",
+            "snapshotId": "4ade347",
+            "table": "liquibase.structure.core.Table#4ade346",
+            "unique": true
+          }
+        },
+        {
+          "index": {
+            "columns": [
+              {
+                "column": {
+                  "name": "id"
+                }
+              }
+            ]
+            ,
+            "name": "IX_pk_attendance_check_session",
+            "snapshotId": "4ade372",
+            "table": "liquibase.structure.core.Table#4ade371",
+            "unique": true
+          }
+        },
+        {
+          "index": {
+            "columns": [
+              {
+                "column": {
+                  "name": "id"
+                }
+              }
+            ]
+            ,
+            "name": "IX_pk_event",
+            "snapshotId": "4ade319",
+            "table": "liquibase.structure.core.Table#4ade318",
+            "unique": true
+          }
+        },
+        {
+          "index": {
+            "columns": [
+              {
+                "column": {
+                  "name": "id"
+                }
+              }
+            ]
+            ,
+            "name": "IX_pk_event_tag_entity",
+            "snapshotId": "4ade312",
+            "table": "liquibase.structure.core.Table#4ade308",
+            "unique": true
+          }
+        },
+        {
+          "index": {
+            "columns": [
+              {
+                "column": {
+                  "name": "id"
+                }
+              }
+            ]
+            ,
+            "name": "IX_pk_event_term",
+            "snapshotId": "4ade382",
+            "table": "liquibase.structure.core.Table#4ade381",
+            "unique": true
+          }
+        },
+        {
+          "index": {
+            "columns": [
+              {
+                "column": {
+                  "name": "id"
+                }
+              }
+            ]
+            ,
+            "name": "IX_pk_notification",
+            "snapshotId": "4ade421",
+            "table": "liquibase.structure.core.Table#4ade420",
+            "unique": true
+          }
+        },
+        {
+          "index": {
+            "columns": [
+              {
+                "column": {
+                  "name": "id"
+                }
+              }
+            ]
+            ,
+            "name": "IX_pk_password_reset_token",
+            "snapshotId": "4ade488",
+            "table": "liquibase.structure.core.Table#4ade487",
+            "unique": true
+          }
+        },
+        {
+          "index": {
+            "columns": [
+              {
+                "column": {
+                  "name": "id"
+                }
+              }
+            ]
+            ,
+            "name": "IX_pk_refresh_token",
+            "snapshotId": "4ade445",
+            "table": "liquibase.structure.core.Table#4ade444",
+            "unique": true
+          }
+        },
+        {
+          "index": {
+            "columns": [
+              {
+                "column": {
+                  "name": "id"
+                }
+              }
+            ]
+            ,
+            "name": "IX_pk_registration",
+            "snapshotId": "4ade499",
+            "table": "liquibase.structure.core.Table#4ade498",
+            "unique": true
+          }
+        },
+        {
+          "index": {
+            "columns": [
+              {
+                "column": {
+                  "name": "rev"
+                }
+              }
+            ]
+            ,
+            "name": "IX_pk_revinfo",
+            "snapshotId": "4ade440",
+            "table": "liquibase.structure.core.Table#4ade439",
+            "unique": true
+          }
+        },
+        {
+          "index": {
+            "columns": [
+              {
+                "column": {
+                  "name": "id"
+                }
+              }
+            ]
+            ,
+            "name": "IX_pk_schedule_entry",
+            "snapshotId": "4ade477",
+            "table": "liquibase.structure.core.Table#4ade476",
+            "unique": true
+          }
+        },
+        {
+          "index": {
+            "columns": [
+              {
+                "column": {
+                  "name": "id"
+                }
+              }
+            ]
+            ,
+            "name": "IX_pk_tag",
+            "snapshotId": "4ade329",
+            "table": "liquibase.structure.core.Table#4ade328",
+            "unique": true
+          }
+        },
+        {
+          "index": {
+            "columns": [
+              {
+                "column": {
+                  "name": "id"
+                }
+              }
+            ]
+            ,
+            "name": "IX_pk_ticket",
+            "snapshotId": "4ade400",
+            "table": "liquibase.structure.core.Table#4ade399",
+            "unique": true
+          }
+        },
+        {
+          "index": {
+            "columns": [
+              {
+                "column": {
+                  "name": "id"
+                }
+              }
+            ]
+            ,
+            "name": "IX_pk_ticket_check",
+            "snapshotId": "4ade361",
+            "table": "liquibase.structure.core.Table#4ade360",
+            "unique": true
+          }
+        },
+        {
+          "index": {
+            "columns": [
+              {
+                "column": {
+                  "name": "id"
+                }
+              }
+            ]
+            ,
+            "name": "IX_pk_ticket_type",
+            "snapshotId": "4ade429",
+            "table": "liquibase.structure.core.Table#4ade428",
+            "unique": true
+          }
+        },
+        {
+          "index": {
+            "columns": [
+              {
+                "column": {
+                  "name": "id"
+                }
+              }
+            ]
+            ,
+            "name": "IX_pk_user_device",
+            "snapshotId": "4ade468",
+            "table": "liquibase.structure.core.Table#4ade465",
+            "unique": true
+          }
+        },
+        {
+          "index": {
+            "columns": [
+              {
+                "column": {
+                  "name": "id"
+                }
+              }
+            ]
+            ,
+            "name": "IX_pk_user_notification",
+            "snapshotId": "4ade410",
+            "table": "liquibase.structure.core.Table#4ade409",
+            "unique": true
+          }
+        },
+        {
+          "index": {
+            "columns": [
+              {
+                "column": {
+                  "name": "id"
+                }
+              }
+            ]
+            ,
+            "name": "IX_pk_user_role_in_event",
+            "snapshotId": "4ade340",
+            "table": "liquibase.structure.core.Table#4ade335",
+            "unique": true
+          }
+        }
+      ]
+      ,
+      "liquibase.structure.core.PrimaryKey": [
+        {
+          "primaryKey": {
+            "backingIndex": "liquibase.structure.core.Index#4ade347",
+            "columns": [
+              "liquibase.structure.core.Column#4ade345"
+            ]
+            ,
+            "name": "pk_application_user",
+            "snapshotId": "4ade357",
+            "table": "liquibase.structure.core.Table#4ade346"
+          }
+        },
+        {
+          "primaryKey": {
+            "backingIndex": "liquibase.structure.core.Index#4ade372",
+            "columns": [
+              "liquibase.structure.core.Column#4ade370"
+            ]
+            ,
+            "name": "pk_attendance_check_session",
+            "snapshotId": "4ade396",
+            "table": "liquibase.structure.core.Table#4ade371"
+          }
+        },
+        {
+          "primaryKey": {
+            "backingIndex": "liquibase.structure.core.Index#4ade319",
+            "columns": [
+              "liquibase.structure.core.Column#4ade317"
+            ]
+            ,
+            "name": "pk_event",
+            "snapshotId": "4ade325",
+            "table": "liquibase.structure.core.Table#4ade318"
+          }
+        },
+        {
+          "primaryKey": {
+            "backingIndex": "liquibase.structure.core.Index#4ade312",
+            "columns": [
+              "liquibase.structure.core.Column#4ade313"
+            ]
+            ,
+            "name": "pk_event_tag_entity",
+            "snapshotId": "4ade334",
+            "table": "liquibase.structure.core.Table#4ade308"
+          }
+        },
+        {
+          "primaryKey": {
+            "backingIndex": "liquibase.structure.core.Index#4ade382",
+            "columns": [
+              "liquibase.structure.core.Column#4ade380"
+            ]
+            ,
+            "name": "pk_event_term",
+            "snapshotId": "4ade394",
+            "table": "liquibase.structure.core.Table#4ade381"
+          }
+        },
+        {
+          "primaryKey": {
+            "backingIndex": "liquibase.structure.core.Index#4ade421",
+            "columns": [
+              "liquibase.structure.core.Column#4ade419"
+            ]
+            ,
+            "name": "pk_notification",
+            "snapshotId": "4ade426",
+            "table": "liquibase.structure.core.Table#4ade420"
+          }
+        },
+        {
+          "primaryKey": {
+            "backingIndex": "liquibase.structure.core.Index#4ade488",
+            "columns": [
+              "liquibase.structure.core.Column#4ade489"
+            ]
+            ,
+            "name": "pk_password_reset_token",
+            "snapshotId": "4ade497",
+            "table": "liquibase.structure.core.Table#4ade487"
+          }
+        },
+        {
+          "primaryKey": {
+            "backingIndex": "liquibase.structure.core.Index#4ade445",
+            "columns": [
+              "liquibase.structure.core.Column#4ade446"
+            ]
+            ,
+            "name": "pk_refresh_token",
+            "snapshotId": "4ade454",
+            "table": "liquibase.structure.core.Table#4ade444"
+          }
+        },
+        {
+          "primaryKey": {
+            "backingIndex": "liquibase.structure.core.Index#4ade499",
+            "columns": [
+              "liquibase.structure.core.Column#4ade500"
+            ]
+            ,
+            "name": "pk_registration",
+            "snapshotId": "4ade510",
+            "table": "liquibase.structure.core.Table#4ade498"
+          }
+        },
+        {
+          "primaryKey": {
+            "backingIndex": "liquibase.structure.core.Index#4ade440",
+            "columns": [
+              "liquibase.structure.core.Column#4ade441"
+            ]
+            ,
+            "name": "pk_revinfo",
+            "snapshotId": "4ade443",
+            "table": "liquibase.structure.core.Table#4ade439"
+          }
+        },
+        {
+          "primaryKey": {
+            "backingIndex": "liquibase.structure.core.Index#4ade477",
+            "columns": [
+              "liquibase.structure.core.Column#4ade478"
+            ]
+            ,
+            "name": "pk_schedule_entry",
+            "snapshotId": "4ade486",
+            "table": "liquibase.structure.core.Table#4ade476"
+          }
+        },
+        {
+          "primaryKey": {
+            "backingIndex": "liquibase.structure.core.Index#4ade329",
+            "columns": [
+              "liquibase.structure.core.Column#4ade327"
+            ]
+            ,
+            "name": "pk_tag",
+            "snapshotId": "4ade333",
+            "table": "liquibase.structure.core.Table#4ade328"
+          }
+        },
+        {
+          "primaryKey": {
+            "backingIndex": "liquibase.structure.core.Index#4ade400",
+            "columns": [
+              "liquibase.structure.core.Column#4ade398"
+            ]
+            ,
+            "name": "pk_ticket",
+            "snapshotId": "4ade407",
+            "table": "liquibase.structure.core.Table#4ade399"
+          }
+        },
+        {
+          "primaryKey": {
+            "backingIndex": "liquibase.structure.core.Index#4ade361",
+            "columns": [
+              "liquibase.structure.core.Column#4ade362"
+            ]
+            ,
+            "name": "pk_ticket_check",
+            "snapshotId": "4ade408",
+            "table": "liquibase.structure.core.Table#4ade360"
+          }
+        },
+        {
+          "primaryKey": {
+            "backingIndex": "liquibase.structure.core.Index#4ade429",
+            "columns": [
+              "liquibase.structure.core.Column#4ade430"
+            ]
+            ,
+            "name": "pk_ticket_type",
+            "snapshotId": "4ade438",
+            "table": "liquibase.structure.core.Table#4ade428"
+          }
+        },
+        {
+          "primaryKey": {
+            "backingIndex": "liquibase.structure.core.Index#4ade468",
+            "columns": [
+              "liquibase.structure.core.Column#4ade469"
+            ]
+            ,
+            "name": "pk_user_device",
+            "snapshotId": "4ade475",
+            "table": "liquibase.structure.core.Table#4ade465"
+          }
+        },
+        {
+          "primaryKey": {
+            "backingIndex": "liquibase.structure.core.Index#4ade410",
+            "columns": [
+              "liquibase.structure.core.Column#4ade411"
+            ]
+            ,
+            "name": "pk_user_notification",
+            "snapshotId": "4ade427",
+            "table": "liquibase.structure.core.Table#4ade409"
+          }
+        },
+        {
+          "primaryKey": {
+            "backingIndex": "liquibase.structure.core.Index#4ade340",
+            "columns": [
+              "liquibase.structure.core.Column#4ade341"
+            ]
+            ,
+            "name": "pk_user_role_in_event",
+            "snapshotId": "4ade359",
+            "table": "liquibase.structure.core.Table#4ade335"
+          }
+        }
+      ]
+      ,
+      "liquibase.structure.core.Schema": [
+        {
+          "schema": {
+            "catalog": "liquibase.structure.core.Catalog#4ade306",
+            "default": true,
+            "snapshotId": "4ade307"
+          }
+        }
+      ]
+      ,
+      "liquibase.structure.core.Sequence": [
+        {
+          "sequence": {
+            "incrementBy": "50!{java.math.BigInteger}",
+            "name": "revinfo_seq",
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade511",
+            "startValue": "1!{java.math.BigInteger}"
+          }
+        }
+      ]
+      ,
+      "liquibase.structure.core.Table": [
+        {
+          "table": {
+            "columns": [
+              "liquibase.structure.core.Column#4ade345",
+              "liquibase.structure.core.Column#4ade348",
+              "liquibase.structure.core.Column#4ade349",
+              "liquibase.structure.core.Column#4ade350",
+              "liquibase.structure.core.Column#4ade351",
+              "liquibase.structure.core.Column#4ade352",
+              "liquibase.structure.core.Column#4ade353",
+              "liquibase.structure.core.Column#4ade354",
+              "liquibase.structure.core.Column#4ade355",
+              "liquibase.structure.core.Column#4ade356"
+            ]
+            ,
+            "indexes": [
+              "liquibase.structure.core.Index#4ade347"
+            ]
+            ,
+            "name": "application_user",
+            "primaryKey": "liquibase.structure.core.PrimaryKey#4ade357",
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade346"
+          }
+        },
+        {
+          "table": {
+            "columns": [
+              "liquibase.structure.core.Column#4ade370",
+              "liquibase.structure.core.Column#4ade373",
+              "liquibase.structure.core.Column#4ade374",
+              "liquibase.structure.core.Column#4ade375",
+              "liquibase.structure.core.Column#4ade376",
+              "liquibase.structure.core.Column#4ade377",
+              "liquibase.structure.core.Column#4ade378"
+            ]
+            ,
+            "indexes": [
+              "liquibase.structure.core.Index#4ade372"
+            ]
+            ,
+            "name": "attendance_check_session",
+            "outgoingForeignKeys": [
+              "liquibase.structure.core.ForeignKey#4ade379",
+              "liquibase.structure.core.ForeignKey#4ade395"
+            ]
+            ,
+            "primaryKey": "liquibase.structure.core.PrimaryKey#4ade396",
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade371"
+          }
+        },
+        {
+          "table": {
+            "columns": [
+              "liquibase.structure.core.Column#4ade458",
+              "liquibase.structure.core.Column#4ade457"
+            ]
+            ,
+            "name": "attendance_check_session_ticket_checks",
+            "outgoingForeignKeys": [
+              "liquibase.structure.core.ForeignKey#4ade459",
+              "liquibase.structure.core.ForeignKey#4ade460"
+            ]
+            ,
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade455",
+            "uniqueConstraints": [
+              "liquibase.structure.core.UniqueConstraint#4ade456"
+            ]
+            
+          }
+        },
+        {
+          "table": {
+            "columns": [
+              "liquibase.structure.core.Column#4ade317",
+              "liquibase.structure.core.Column#4ade320",
+              "liquibase.structure.core.Column#4ade321",
+              "liquibase.structure.core.Column#4ade322",
+              "liquibase.structure.core.Column#4ade323",
+              "liquibase.structure.core.Column#4ade324"
+            ]
+            ,
+            "indexes": [
+              "liquibase.structure.core.Index#4ade319"
+            ]
+            ,
+            "name": "event",
+            "primaryKey": "liquibase.structure.core.PrimaryKey#4ade325",
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade318"
+          }
+        },
+        {
+          "table": {
+            "columns": [
+              "liquibase.structure.core.Column#4ade313",
+              "liquibase.structure.core.Column#4ade314",
+              "liquibase.structure.core.Column#4ade315",
+              "liquibase.structure.core.Column#4ade310",
+              "liquibase.structure.core.Column#4ade311"
+            ]
+            ,
+            "indexes": [
+              "liquibase.structure.core.Index#4ade312"
+            ]
+            ,
+            "name": "event_tag_entity",
+            "outgoingForeignKeys": [
+              "liquibase.structure.core.ForeignKey#4ade316",
+              "liquibase.structure.core.ForeignKey#4ade326"
+            ]
+            ,
+            "primaryKey": "liquibase.structure.core.PrimaryKey#4ade334",
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade308",
+            "uniqueConstraints": [
+              "liquibase.structure.core.UniqueConstraint#4ade309"
+            ]
+            
+          }
+        },
+        {
+          "table": {
+            "columns": [
+              "liquibase.structure.core.Column#4ade380",
+              "liquibase.structure.core.Column#4ade383",
+              "liquibase.structure.core.Column#4ade384",
+              "liquibase.structure.core.Column#4ade385",
+              "liquibase.structure.core.Column#4ade386",
+              "liquibase.structure.core.Column#4ade387",
+              "liquibase.structure.core.Column#4ade388",
+              "liquibase.structure.core.Column#4ade389",
+              "liquibase.structure.core.Column#4ade390",
+              "liquibase.structure.core.Column#4ade391",
+              "liquibase.structure.core.Column#4ade392"
+            ]
+            ,
+            "indexes": [
+              "liquibase.structure.core.Index#4ade382"
+            ]
+            ,
+            "name": "event_term",
+            "outgoingForeignKeys": [
+              "liquibase.structure.core.ForeignKey#4ade393"
+            ]
+            ,
+            "primaryKey": "liquibase.structure.core.PrimaryKey#4ade394",
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade381"
+          }
+        },
+        {
+          "table": {
+            "columns": [
+              "liquibase.structure.core.Column#4ade419",
+              "liquibase.structure.core.Column#4ade422",
+              "liquibase.structure.core.Column#4ade423",
+              "liquibase.structure.core.Column#4ade424",
+              "liquibase.structure.core.Column#4ade425"
+            ]
+            ,
+            "indexes": [
+              "liquibase.structure.core.Index#4ade421"
+            ]
+            ,
+            "name": "notification",
+            "primaryKey": "liquibase.structure.core.PrimaryKey#4ade426",
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade420"
+          }
+        },
+        {
+          "table": {
+            "columns": [
+              "liquibase.structure.core.Column#4ade489",
+              "liquibase.structure.core.Column#4ade490",
+              "liquibase.structure.core.Column#4ade491",
+              "liquibase.structure.core.Column#4ade492",
+              "liquibase.structure.core.Column#4ade493",
+              "liquibase.structure.core.Column#4ade494",
+              "liquibase.structure.core.Column#4ade495"
+            ]
+            ,
+            "indexes": [
+              "liquibase.structure.core.Index#4ade488"
+            ]
+            ,
+            "name": "password_reset_token",
+            "outgoingForeignKeys": [
+              "liquibase.structure.core.ForeignKey#4ade496"
+            ]
+            ,
+            "primaryKey": "liquibase.structure.core.PrimaryKey#4ade497",
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade487"
+          }
+        },
+        {
+          "table": {
+            "columns": [
+              "liquibase.structure.core.Column#4ade446",
+              "liquibase.structure.core.Column#4ade447",
+              "liquibase.structure.core.Column#4ade448",
+              "liquibase.structure.core.Column#4ade449",
+              "liquibase.structure.core.Column#4ade450",
+              "liquibase.structure.core.Column#4ade451",
+              "liquibase.structure.core.Column#4ade452"
+            ]
+            ,
+            "indexes": [
+              "liquibase.structure.core.Index#4ade445"
+            ]
+            ,
+            "name": "refresh_token",
+            "outgoingForeignKeys": [
+              "liquibase.structure.core.ForeignKey#4ade453"
+            ]
+            ,
+            "primaryKey": "liquibase.structure.core.PrimaryKey#4ade454",
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade444"
+          }
+        },
+        {
+          "table": {
+            "columns": [
+              "liquibase.structure.core.Column#4ade500",
+              "liquibase.structure.core.Column#4ade501",
+              "liquibase.structure.core.Column#4ade502",
+              "liquibase.structure.core.Column#4ade503",
+              "liquibase.structure.core.Column#4ade504",
+              "liquibase.structure.core.Column#4ade505",
+              "liquibase.structure.core.Column#4ade506",
+              "liquibase.structure.core.Column#4ade507"
+            ]
+            ,
+            "indexes": [
+              "liquibase.structure.core.Index#4ade499"
+            ]
+            ,
+            "name": "registration",
+            "outgoingForeignKeys": [
+              "liquibase.structure.core.ForeignKey#4ade508",
+              "liquibase.structure.core.ForeignKey#4ade509"
+            ]
+            ,
+            "primaryKey": "liquibase.structure.core.PrimaryKey#4ade510",
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade498"
+          }
+        },
+        {
+          "table": {
+            "columns": [
+              "liquibase.structure.core.Column#4ade462",
+              "liquibase.structure.core.Column#4ade463"
+            ]
+            ,
+            "name": "revchanges",
+            "outgoingForeignKeys": [
+              "liquibase.structure.core.ForeignKey#4ade464"
+            ]
+            ,
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade461"
+          }
+        },
+        {
+          "table": {
+            "columns": [
+              "liquibase.structure.core.Column#4ade441",
+              "liquibase.structure.core.Column#4ade442"
+            ]
+            ,
+            "indexes": [
+              "liquibase.structure.core.Index#4ade440"
+            ]
+            ,
+            "name": "revinfo",
+            "primaryKey": "liquibase.structure.core.PrimaryKey#4ade443",
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade439"
+          }
+        },
+        {
+          "table": {
+            "columns": [
+              "liquibase.structure.core.Column#4ade478",
+              "liquibase.structure.core.Column#4ade479",
+              "liquibase.structure.core.Column#4ade480",
+              "liquibase.structure.core.Column#4ade481",
+              "liquibase.structure.core.Column#4ade482",
+              "liquibase.structure.core.Column#4ade483",
+              "liquibase.structure.core.Column#4ade484"
+            ]
+            ,
+            "indexes": [
+              "liquibase.structure.core.Index#4ade477"
+            ]
+            ,
+            "name": "schedule_entry",
+            "outgoingForeignKeys": [
+              "liquibase.structure.core.ForeignKey#4ade485"
+            ]
+            ,
+            "primaryKey": "liquibase.structure.core.PrimaryKey#4ade486",
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade476"
+          }
+        },
+        {
+          "table": {
+            "columns": [
+              "liquibase.structure.core.Column#4ade327",
+              "liquibase.structure.core.Column#4ade330",
+              "liquibase.structure.core.Column#4ade331",
+              "liquibase.structure.core.Column#4ade332"
+            ]
+            ,
+            "indexes": [
+              "liquibase.structure.core.Index#4ade329"
+            ]
+            ,
+            "name": "tag",
+            "primaryKey": "liquibase.structure.core.PrimaryKey#4ade333",
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade328"
+          }
+        },
+        {
+          "table": {
+            "columns": [
+              "liquibase.structure.core.Column#4ade398",
+              "liquibase.structure.core.Column#4ade401",
+              "liquibase.structure.core.Column#4ade402",
+              "liquibase.structure.core.Column#4ade403",
+              "liquibase.structure.core.Column#4ade404",
+              "liquibase.structure.core.Column#4ade405",
+              "liquibase.structure.core.Column#4ade406"
+            ]
+            ,
+            "indexes": [
+              "liquibase.structure.core.Index#4ade400"
+            ]
+            ,
+            "name": "ticket",
+            "primaryKey": "liquibase.structure.core.PrimaryKey#4ade407",
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade399"
+          }
+        },
+        {
+          "table": {
+            "columns": [
+              "liquibase.structure.core.Column#4ade362",
+              "liquibase.structure.core.Column#4ade363",
+              "liquibase.structure.core.Column#4ade364",
+              "liquibase.structure.core.Column#4ade365",
+              "liquibase.structure.core.Column#4ade366",
+              "liquibase.structure.core.Column#4ade367",
+              "liquibase.structure.core.Column#4ade368"
+            ]
+            ,
+            "indexes": [
+              "liquibase.structure.core.Index#4ade361"
+            ]
+            ,
+            "name": "ticket_check",
+            "outgoingForeignKeys": [
+              "liquibase.structure.core.ForeignKey#4ade369",
+              "liquibase.structure.core.ForeignKey#4ade397"
+            ]
+            ,
+            "primaryKey": "liquibase.structure.core.PrimaryKey#4ade408",
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade360"
+          }
+        },
+        {
+          "table": {
+            "columns": [
+              "liquibase.structure.core.Column#4ade430",
+              "liquibase.structure.core.Column#4ade431",
+              "liquibase.structure.core.Column#4ade432",
+              "liquibase.structure.core.Column#4ade433",
+              "liquibase.structure.core.Column#4ade434",
+              "liquibase.structure.core.Column#4ade435",
+              "liquibase.structure.core.Column#4ade436"
+            ]
+            ,
+            "indexes": [
+              "liquibase.structure.core.Index#4ade429"
+            ]
+            ,
+            "name": "ticket_type",
+            "outgoingForeignKeys": [
+              "liquibase.structure.core.ForeignKey#4ade437"
+            ]
+            ,
+            "primaryKey": "liquibase.structure.core.PrimaryKey#4ade438",
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade428"
+          }
+        },
+        {
+          "table": {
+            "columns": [
+              "liquibase.structure.core.Column#4ade469",
+              "liquibase.structure.core.Column#4ade470",
+              "liquibase.structure.core.Column#4ade471",
+              "liquibase.structure.core.Column#4ade472",
+              "liquibase.structure.core.Column#4ade467",
+              "liquibase.structure.core.Column#4ade473"
+            ]
+            ,
+            "indexes": [
+              "liquibase.structure.core.Index#4ade468"
+            ]
+            ,
+            "name": "user_device",
+            "outgoingForeignKeys": [
+              "liquibase.structure.core.ForeignKey#4ade474"
+            ]
+            ,
+            "primaryKey": "liquibase.structure.core.PrimaryKey#4ade475",
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade465",
+            "uniqueConstraints": [
+              "liquibase.structure.core.UniqueConstraint#4ade466"
+            ]
+            
+          }
+        },
+        {
+          "table": {
+            "columns": [
+              "liquibase.structure.core.Column#4ade411",
+              "liquibase.structure.core.Column#4ade412",
+              "liquibase.structure.core.Column#4ade413",
+              "liquibase.structure.core.Column#4ade414",
+              "liquibase.structure.core.Column#4ade415",
+              "liquibase.structure.core.Column#4ade416"
+            ]
+            ,
+            "indexes": [
+              "liquibase.structure.core.Index#4ade410"
+            ]
+            ,
+            "name": "user_notification",
+            "outgoingForeignKeys": [
+              "liquibase.structure.core.ForeignKey#4ade417",
+              "liquibase.structure.core.ForeignKey#4ade418"
+            ]
+            ,
+            "primaryKey": "liquibase.structure.core.PrimaryKey#4ade427",
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade409"
+          }
+        },
+        {
+          "table": {
+            "columns": [
+              "liquibase.structure.core.Column#4ade341",
+              "liquibase.structure.core.Column#4ade342",
+              "liquibase.structure.core.Column#4ade343",
+              "liquibase.structure.core.Column#4ade337",
+              "liquibase.structure.core.Column#4ade338",
+              "liquibase.structure.core.Column#4ade339"
+            ]
+            ,
+            "indexes": [
+              "liquibase.structure.core.Index#4ade340"
+            ]
+            ,
+            "name": "user_role_in_event",
+            "outgoingForeignKeys": [
+              "liquibase.structure.core.ForeignKey#4ade344",
+              "liquibase.structure.core.ForeignKey#4ade358"
+            ]
+            ,
+            "primaryKey": "liquibase.structure.core.PrimaryKey#4ade359",
+            "schema": "liquibase.structure.core.Schema#4ade307",
+            "snapshotId": "4ade335",
+            "uniqueConstraints": [
+              "liquibase.structure.core.UniqueConstraint#4ade336"
+            ]
+            
+          }
+        }
+      ]
+      ,
+      "liquibase.structure.core.UniqueConstraint": [
+        {
+          "uniqueConstraint": {
+            "clustered": false,
+            "columns": [
+              "liquibase.structure.core.Column#4ade457"
+            ]
+            ,
+            "deferrable": false,
+            "disabled": false,
+            "initiallyDeferred": false,
+            "name": "uc_attendance_check_session_ticket_checks_ticketchecks",
+            "snapshotId": "4ade456",
+            "table": "liquibase.structure.core.Table#4ade455",
+            "validate": true
+          }
+        },
+        {
+          "uniqueConstraint": {
+            "clustered": false,
+            "columns": [
+              "liquibase.structure.core.Column#4ade310",
+              "liquibase.structure.core.Column#4ade311"
+            ]
+            ,
+            "deferrable": false,
+            "disabled": false,
+            "initiallyDeferred": false,
+            "name": "uc_event_tag_event_tag",
+            "snapshotId": "4ade309",
+            "table": "liquibase.structure.core.Table#4ade308",
+            "validate": true
+          }
+        },
+        {
+          "uniqueConstraint": {
+            "clustered": false,
+            "columns": [
+              "liquibase.structure.core.Column#4ade467"
+            ]
+            ,
+            "deferrable": false,
+            "disabled": false,
+            "initiallyDeferred": false,
+            "name": "uc_user_device_token",
+            "snapshotId": "4ade466",
+            "table": "liquibase.structure.core.Table#4ade465",
+            "validate": true
+          }
+        },
+        {
+          "uniqueConstraint": {
+            "clustered": false,
+            "columns": [
+              "liquibase.structure.core.Column#4ade337",
+              "liquibase.structure.core.Column#4ade338",
+              "liquibase.structure.core.Column#4ade339"
+            ]
+            ,
+            "deferrable": false,
+            "disabled": false,
+            "initiallyDeferred": false,
+            "name": "uc_user_role_in_event_user_event_role",
+            "snapshotId": "4ade336",
+            "table": "liquibase.structure.core.Table#4ade335",
+            "validate": true
+          }
+        }
+      ]
+      
+    },
+    "snapshotControl": {
+      "snapshotControl": {
+        "includedType": [
+          "liquibase.structure.core.Catalog",
+          "liquibase.structure.core.Column",
+          "liquibase.structure.core.ForeignKey",
+          "liquibase.structure.core.Index",
+          "liquibase.structure.core.PrimaryKey",
+          "liquibase.structure.core.Schema",
+          "liquibase.structure.core.Sequence",
+          "liquibase.structure.core.Table",
+          "liquibase.structure.core.UniqueConstraint",
+          "liquibase.structure.core.View"
+        ]
+        
+      }
+    }
+  }
+}

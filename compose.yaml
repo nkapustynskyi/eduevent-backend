@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: 'postgres:18'
+    container_name: io-backend-db
+    environment:
+      - 'POSTGRES_DB=eduevent'
+      - 'POSTGRES_PASSWORD=eduevent'
+      - 'POSTGRES_USER=eduevent'
+    ports:
+      - '5263:5432'

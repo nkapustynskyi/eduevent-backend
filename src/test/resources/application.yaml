@@ -1,0 +1,21 @@
+spring:
+  mail:
+    host: localhost
+    port: 1025
+pl:
+  lodz:
+    p:
+      io:
+        backend:
+          ticket:
+            jwt:
+              issuer: eduevent
+              # Ed25519 key pair (PKCS#8 private key, X.509 public key)
+              private-key: classpath:ticket-jwt-test-private.pem
+              public-key: classpath:ticket-jwt-test-public.pem
+
+          notification:
+            firebase:
+              use-real-service: false
+            mail:
+              sender-address: no-reply@example.com
